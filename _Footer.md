@@ -1,0 +1,2 @@
+Now buying [used cars in uae](https://www.albacars.ae/) is very easy. Alba Cars gives you online benefits such as certified second hand cars, EMI along with inspection of your old car. Find great deals on good condition [second hand Cars in Dubai](https://www.albacars.ae/buy-used-cars-uae), UAE . Visit for [Used Cars For Sale](https://www.albacars.ae/buy-used-cars-uae) & [Sell my car dubai](https://www.albacars.ae/sell-used-car-dubai)
+![Dubai cars](https://www.albacars.ae/public/timbthumb.php?src=https://www.albacars.ae/public/images/vehicles/62a9d7beba0de.JPG&w=1000&h=auto)
